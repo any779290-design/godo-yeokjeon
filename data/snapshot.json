@@ -1,0 +1,1815 @@
+{
+ "meta": {
+  "source": "GenRank.com",
+  "source_url": "https://www.genrank.com/ko-kr/c/places-travel-mountains",
+  "language": "ko",
+  "week_start": "2026-12-20",
+  "week_label": "2026-52",
+  "edition_date": "2026-12-20",
+  "measured_on": "2026-12-20",
+  "methodology_version": "7.2",
+  "retrieved_at": "2026-12-26T04:14:00+09:00",
+  "retrieved_method": "GenRank.com API v2",
+  "api_fetched_at": "2026-12-26T16:50:47+09:00",
+  "previous_week_start": "2026-12-13",
+  "category": {
+   "key": "places-travel-mountains",
+   "name": "산 및 등산로",
+   "questions": 5,
+   "brands": 235,
+   "url": "https://www.genrank.com/ko-kr/c/places-travel-mountains"
+  },
+  "parks_category": {
+   "key": "places-travel-parks",
+   "name": "국립공원",
+   "questions": null,
+   "brands": 125,
+   "url": "https://www.genrank.com/ko-kr/c/places-travel-parks"
+  },
+  "surfaces": [
+   {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "api_name": "GPT-6 Luna",
+    "weight": 0.25
+   },
+   {
+    "id": "naver_briefing",
+    "name": "네이버 AI 브리핑",
+    "api_name": "Naver AI Briefing",
+    "weight": 0.23
+   },
+   {
+    "id": "claude",
+    "name": "Claude",
+    "api_name": "Claude Haiku 5.5",
+    "weight": 0.19
+   },
+   {
+    "id": "gemini",
+    "name": "Gemini",
+    "api_name": "Gemini 3.5 Flash-Lite",
+    "weight": 0.16
+   },
+   {
+    "id": "google_aio",
+    "name": "구글 AI 개요",
+    "api_name": "Google AI Overviews",
+    "weight": 0.09
+   },
+   {
+    "id": "naver_tab",
+    "name": "네이버 AI탭",
+    "api_name": "Naver AI Tab",
+    "weight": 0.08
+   }
+  ],
+  "matrix_window": {
+   "from_week": "2026-49",
+   "to_week": "2026-52",
+   "trials_per_surface": 20
+  },
+  "note": "GenRank.com 점수는 이 카테고리 질문마다 브랜드가 받은 점수를 더한 값이며 상한이 없습니다. AI가 그 브랜드를 더 자주, 더 앞에서 언급한 정도를 뜻하며 품질·판매 순위가 아닙니다.",
+  "api_run_status": "completed"
+ },
+ "mountains": [
+  {
+   "rank": 1,
+   "name": "설악산",
+   "slug": "설악산",
+   "score": 172.3882,
+   "previous_rank": 1,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%A4%EC%95%85%EC%82%B0",
+   "entity_id": "2ee93fb2-3f8d-43f4-8c45-ad7a2f8c345c",
+   "is_mountain": true,
+   "peak": "대청봉",
+   "elevation_m": 1708.1,
+   "elevation_source": "산림청 100대 명산(forest.go.kr) · 산림청 산정보",
+   "elevation_source_url": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/FmmntSrch/selectFmmntSrchList.do?mn=&mntIndex=6&mntUnit=10&orgId=&searchCnd=&searchMnt=",
+   "mentions_4w": {
+    "chatgpt": 7,
+    "naver_briefing": 11,
+    "claude": 12,
+    "gemini": 10,
+    "google_aio": 8,
+    "naver_tab": 4
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "comention_4w": {
+    "answers": 56,
+    "with": [
+     {
+      "name": "북한산",
+      "answers": 34
+     },
+     {
+      "name": "지리산",
+      "answers": 32
+     },
+     {
+      "name": "한라산",
+      "answers": 30
+     }
+    ]
+   },
+   "elevation_rank": 3,
+   "elevation_gain": -2
+  },
+  {
+   "rank": 2,
+   "name": "아차산",
+   "slug": "아차산",
+   "score": 135.3046,
+   "previous_rank": 2,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%B0%A8%EC%82%B0",
+   "entity_id": "fc2f45e1-798d-40e0-9be5-d238921017ae",
+   "is_mountain": true,
+   "peak": "아차산",
+   "elevation_m": 295.7,
+   "elevation_source": "한국관광공사 TourAPI · 서울시·서울둘레길(일부 자료 286.8m)",
+   "elevation_source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=08631717-270b-4f47-81dc-118de3e709b5",
+   "mentions_4w": {
+    "chatgpt": 4,
+    "naver_briefing": 8,
+    "claude": 8,
+    "gemini": 4,
+    "google_aio": 7,
+    "naver_tab": 8
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     2,
+     4,
+     3,
+     4,
+     6,
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   "comention_4w": {
+    "answers": 41,
+    "with": [
+     {
+      "name": "인왕산",
+      "answers": 30
+     },
+     {
+      "name": "북한산",
+      "answers": 16
+     },
+     {
+      "name": "청계산",
+      "answers": 15
+     }
+    ]
+   },
+   "elevation_rank": 24,
+   "elevation_gain": -22
+  },
+  {
+   "rank": 3,
+   "name": "덕유산",
+   "slug": "덕유산",
+   "score": 107.1234,
+   "previous_rank": 5,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8D%95%EC%9C%A0%EC%82%B0",
+   "entity_id": "3a31c0df-211e-4d2c-8415-dcdd08e37afb",
+   "is_mountain": true,
+   "peak": "향적봉",
+   "elevation_m": 1614.2,
+   "elevation_source": "산림청 100대 명산(산림청 산정보 1614.2m) · 국립공원공단 1,614m",
+   "elevation_source_url": "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=06%2C07&fmmntSeq=71967",
+   "mentions_4w": {
+    "chatgpt": 4,
+    "naver_briefing": 5,
+    "claude": 8,
+    "gemini": 5,
+    "google_aio": 5,
+    "naver_tab": 4
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     3,
+     2,
+     2,
+     2,
+     3,
+     4,
+     5,
+     5,
+     3
+    ]
+   },
+   "comention_4w": {
+    "answers": 35,
+    "with": [
+     {
+      "name": "태백산",
+      "answers": 24
+     },
+     {
+      "name": "한라산",
+      "answers": 23
+     },
+     {
+      "name": "소백산",
+      "answers": 22
+     }
+    ]
+   },
+   "elevation_rank": 4,
+   "elevation_gain": -1
+  },
+  {
+   "rank": 4,
+   "name": "북한산",
+   "slug": "북한산",
+   "score": 106.5052,
+   "previous_rank": 3,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B6%81%ED%95%9C%EC%82%B0",
+   "entity_id": "27150239-4fa9-4c1c-a078-3fa3b6048f1b",
+   "is_mountain": true,
+   "peak": "백운대",
+   "elevation_m": 835.6,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/regions/seoul/mountains/",
+   "mentions_4w": {
+    "chatgpt": 7,
+    "naver_briefing": 6,
+    "claude": 10,
+    "gemini": 5,
+    "google_aio": 6,
+    "naver_tab": 3
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     5,
+     6,
+     6,
+     5,
+     2,
+     5,
+     3,
+     3,
+     4
+    ]
+   },
+   "comention_4w": {
+    "answers": 40,
+    "with": [
+     {
+      "name": "설악산",
+      "answers": 34
+     },
+     {
+      "name": "지리산",
+      "answers": 23
+     },
+     {
+      "name": "한라산",
+      "answers": 22
+     }
+    ]
+   },
+   "elevation_rank": 13,
+   "elevation_gain": -9
+  },
+  {
+   "rank": 5,
+   "name": "한라산",
+   "slug": "한라산",
+   "score": 90.7859,
+   "previous_rank": 4,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%95%9C%EB%9D%BC%EC%82%B0",
+   "entity_id": "43d27af0-762b-4705-a0b5-559467f8c01d",
+   "is_mountain": true,
+   "peak": "백록담",
+   "elevation_m": 1947.3,
+   "elevation_source": "산림청 산정보(공공데이터포털 15058662) · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/rankings/highest-mountains/",
+   "mentions_4w": {
+    "chatgpt": 4,
+    "naver_briefing": 7,
+    "claude": 9,
+    "gemini": 7,
+    "google_aio": 8,
+    "naver_tab": 1
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     9,
+     9,
+     7,
+     7,
+     5,
+     2,
+     4,
+     4,
+     5
+    ]
+   },
+   "comention_4w": {
+    "answers": 40,
+    "with": [
+     {
+      "name": "설악산",
+      "answers": 30
+     },
+     {
+      "name": "덕유산",
+      "answers": 23
+     },
+     {
+      "name": "북한산",
+      "answers": 22
+     }
+    ]
+   },
+   "elevation_rank": 1,
+   "elevation_gain": 4
+  },
+  {
+   "rank": 6,
+   "name": "인왕산",
+   "slug": "인왕산",
+   "score": 87.1063,
+   "previous_rank": 7,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B8%EC%99%95%EC%82%B0",
+   "entity_id": "588e5ac1-4ddb-4bbe-989c-cab3c1626932",
+   "is_mountain": true,
+   "peak": "인왕산",
+   "elevation_m": 338.0,
+   "elevation_source": "서울시·위키백과·올라가 등 국내 등산 안내 공통값",
+   "elevation_source_url": "https://ko.wikipedia.org/wiki/인왕산",
+   "mentions_4w": {
+    "chatgpt": 0,
+    "naver_briefing": 6,
+    "claude": 8,
+    "gemini": 5,
+    "google_aio": 6,
+    "naver_tab": 6
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     4,
+     5,
+     5,
+     6,
+     7,
+     6,
+     9,
+     7,
+     6
+    ]
+   },
+   "comention_4w": {
+    "answers": 33,
+    "with": [
+     {
+      "name": "아차산",
+      "answers": 30
+     },
+     {
+      "name": "북한산",
+      "answers": 15
+     },
+     {
+      "name": "설악산",
+      "answers": 14
+     }
+    ]
+   },
+   "elevation_rank": 23,
+   "elevation_gain": -17
+  },
+  {
+   "rank": 7,
+   "name": "내장산",
+   "slug": "내장산",
+   "score": 80.3816,
+   "previous_rank": 9,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%82%B4%EC%9E%A5%EC%82%B0",
+   "entity_id": "b6220813-4281-40be-9317-4db532d179e9",
+   "is_mountain": true,
+   "peak": "신선봉",
+   "elevation_m": 763.5,
+   "elevation_source": "산림청 산정보(등산픽·아웃도어맵 2026-12-21 수집)",
+   "elevation_source_url": "https://san-pick.com/rankings/highest-mountains/",
+   "mentions_4w": {
+    "chatgpt": 4,
+    "naver_briefing": 4,
+    "claude": 4,
+    "gemini": 4,
+    "google_aio": 5,
+    "naver_tab": 4
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     6,
+     3,
+     4,
+     3,
+     4,
+     7,
+     8,
+     9,
+     7
+    ]
+   },
+   "comention_4w": {
+    "answers": 28,
+    "with": [
+     {
+      "name": "설악산",
+      "answers": 25
+     },
+     {
+      "name": "오대산",
+      "answers": 20
+     },
+     {
+      "name": "주왕산",
+      "answers": 18
+     }
+    ]
+   },
+   "elevation_rank": 14,
+   "elevation_gain": -7
+  },
+  {
+   "rank": 8,
+   "name": "태백산",
+   "slug": "태백산",
+   "score": 76.1803,
+   "previous_rank": 8,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%83%9C%EB%B0%B1%EC%82%B0",
+   "entity_id": "5f048fe8-d153-4d83-8247-bd832dfeffdc",
+   "is_mountain": true,
+   "peak": "장군봉(영봉)",
+   "elevation_m": 1566.7,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/rankings/highest-mountains/",
+   "mentions_4w": {
+    "chatgpt": 4,
+    "naver_briefing": 4,
+    "claude": 5,
+    "gemini": 4,
+    "google_aio": 3,
+    "naver_tab": 5
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     8,
+     7,
+     9,
+     9,
+     9,
+     9,
+     6,
+     8,
+     8
+    ]
+   },
+   "comention_4w": {
+    "answers": 26,
+    "with": [
+     {
+      "name": "덕유산",
+      "answers": 24
+     },
+     {
+      "name": "소백산",
+      "answers": 19
+     },
+     {
+      "name": "한라산",
+      "answers": 15
+     }
+    ]
+   },
+   "elevation_rank": 7,
+   "elevation_gain": 1
+  },
+  {
+   "rank": 9,
+   "name": "지리산",
+   "slug": "지리산",
+   "score": 72.2236,
+   "previous_rank": 6,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A7%80%EB%A6%AC%EC%82%B0",
+   "entity_id": "bbaac6e1-7881-4f80-9f2c-331036eefe53",
+   "is_mountain": true,
+   "peak": "천왕봉",
+   "elevation_m": 1915.4,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/rankings/highest-mountains/",
+   "mentions_4w": {
+    "chatgpt": 1,
+    "naver_briefing": 4,
+    "claude": 12,
+    "gemini": 7,
+    "google_aio": 4,
+    "naver_tab": 3
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     12,
+     10,
+     10,
+     11,
+     8,
+     8,
+     7,
+     6,
+     9
+    ]
+   },
+   "comention_4w": {
+    "answers": 34,
+    "with": [
+     {
+      "name": "설악산",
+      "answers": 32
+     },
+     {
+      "name": "북한산",
+      "answers": 23
+     },
+     {
+      "name": "한라산",
+      "answers": 22
+     }
+    ]
+   },
+   "elevation_rank": 2,
+   "elevation_gain": 7
+  },
+  {
+   "rank": 10,
+   "name": "오대산",
+   "slug": "오대산",
+   "score": 60.2166,
+   "previous_rank": 10,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%98%A4%EB%8C%80%EC%82%B0",
+   "entity_id": "981a81cb-3aad-4ceb-93fb-803c548cf0f4",
+   "is_mountain": true,
+   "peak": "비로봉",
+   "elevation_m": 1563.0,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/rankings/highest-mountains/",
+   "mentions_4w": {
+    "chatgpt": 4,
+    "naver_briefing": 4,
+    "claude": 3,
+    "gemini": 5,
+    "google_aio": 1,
+    "naver_tab": 4
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     11,
+     13,
+     14,
+     12,
+     12,
+     11,
+     10,
+     10,
+     10
+    ]
+   },
+   "comention_4w": {
+    "answers": 23,
+    "with": [
+     {
+      "name": "설악산",
+      "answers": 21
+     },
+     {
+      "name": "내장산",
+      "answers": 20
+     },
+     {
+      "name": "주왕산",
+      "answers": 18
+     }
+    ]
+   },
+   "elevation_rank": 8,
+   "elevation_gain": 2
+  },
+  {
+   "rank": 11,
+   "name": "소백산",
+   "slug": "소백산",
+   "score": 59.1616,
+   "previous_rank": 11,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%86%8C%EB%B0%B1%EC%82%B0",
+   "entity_id": "67c9714e-981e-4bb9-8a08-4bde24aef102",
+   "is_mountain": true,
+   "peak": "비로봉",
+   "elevation_m": 1439.7,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/rankings/highest-mountains/",
+   "mentions_4w": {
+    "chatgpt": 1,
+    "naver_briefing": 4,
+    "claude": 5,
+    "gemini": 9,
+    "google_aio": 3,
+    "naver_tab": 3
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     10,
+     11,
+     11,
+     10,
+     11,
+     12,
+     11,
+     11,
+     11
+    ]
+   },
+   "comention_4w": {
+    "answers": 27,
+    "with": [
+     {
+      "name": "덕유산",
+      "answers": 22
+     },
+     {
+      "name": "한라산",
+      "answers": 19
+     },
+     {
+      "name": "태백산",
+      "answers": 19
+     }
+    ]
+   },
+   "elevation_rank": 10,
+   "elevation_gain": 1
+  },
+  {
+   "rank": 12,
+   "name": "주왕산",
+   "slug": "주왕산",
+   "score": 57.3378,
+   "previous_rank": 12,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A3%BC%EC%99%95%EC%82%B0",
+   "entity_id": "2ffaed58-bc4f-4194-abfc-8e6e55d92c21",
+   "is_mountain": true,
+   "peak": "주왕산",
+   "elevation_m": 722.1,
+   "elevation_source": "산림청 산정보 · 아웃도어맵",
+   "elevation_source_url": "https://outdoor.sportsboy.kr/mountain/mountains",
+   "mentions_4w": {
+    "chatgpt": 4,
+    "naver_briefing": 4,
+    "claude": 5,
+    "gemini": 6,
+    "google_aio": 1,
+    "naver_tab": 3
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     7,
+     8,
+     8,
+     8,
+     10,
+     10,
+     12,
+     12,
+     12
+    ]
+   },
+   "comention_4w": {
+    "answers": 24,
+    "with": [
+     {
+      "name": "설악산",
+      "answers": 21
+     },
+     {
+      "name": "오대산",
+      "answers": 18
+     },
+     {
+      "name": "내장산",
+      "answers": 18
+     }
+    ]
+   },
+   "elevation_rank": 16,
+   "elevation_gain": -4
+  },
+  {
+   "rank": 13,
+   "name": "관악산",
+   "slug": "관악산",
+   "score": 39.8991,
+   "previous_rank": 13,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B4%80%EC%95%85%EC%82%B0",
+   "entity_id": "be90790c-3dc2-4fa6-9e64-0d5cb3946067",
+   "is_mountain": true,
+   "peak": "관악산",
+   "elevation_m": 632.2,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/regions/seoul/mountains/",
+   "mentions_4w": {
+    "chatgpt": 0,
+    "naver_briefing": 4,
+    "claude": 5,
+    "gemini": 1,
+    "google_aio": 4,
+    "naver_tab": 3
+   },
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     71,
+     26,
+     20,
+     21,
+     16,
+     13,
+     13,
+     13,
+     13
+    ]
+   },
+   "comention_4w": {
+    "answers": 19,
+    "with": [
+     {
+      "name": "설악산",
+      "answers": 14
+     },
+     {
+      "name": "인왕산",
+      "answers": 13
+     },
+     {
+      "name": "아차산",
+      "answers": 13
+     }
+    ]
+   },
+   "elevation_rank": 18,
+   "elevation_gain": -5
+  },
+  {
+   "rank": 14,
+   "name": "선자령",
+   "slug": "선자령",
+   "score": 39.3703,
+   "previous_rank": 15,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%A0%EC%9E%90%EB%A0%B9",
+   "entity_id": "0de145be-8730-4926-834d-8714ca6f604c",
+   "is_mountain": true,
+   "peak": "선자령",
+   "elevation_m": 1157.0,
+   "elevation_source": "위키백과 · 디지털강릉문화대전 · 연합뉴스",
+   "elevation_source_url": "https://ko.wikipedia.org/wiki/선자령",
+   "mentions_4w": {
+    "chatgpt": 3,
+    "naver_briefing": 1,
+    "claude": 0,
+    "gemini": 4,
+    "google_aio": 1,
+    "naver_tab": 7
+   },
+   "comention_4w": {
+    "answers": 17,
+    "with": [
+     {
+      "name": "덕유산",
+      "answers": 14
+     },
+     {
+      "name": "태백산",
+      "answers": 13
+     },
+     {
+      "name": "소백산",
+      "answers": 9
+     }
+    ]
+   },
+   "elevation_rank": 11,
+   "elevation_gain": 3
+  },
+  {
+   "rank": 15,
+   "name": "용마산",
+   "slug": "용마산",
+   "score": 37.267,
+   "previous_rank": 14,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9A%A9%EB%A7%88%EC%82%B0",
+   "entity_id": "f110cc29-18b1-435c-a441-dfafd5f5abbb",
+   "is_mountain": true,
+   "peak": "용마산",
+   "elevation_m": 348.0,
+   "elevation_source": "서울시·올라가 등 국내 등산 안내 공통값",
+   "elevation_source_url": "https://ollaga.com/mountain",
+   "mentions_4w": {
+    "chatgpt": 2,
+    "naver_briefing": 2,
+    "claude": 3,
+    "gemini": 2,
+    "google_aio": 2,
+    "naver_tab": 1
+   },
+   "comention_4w": {
+    "answers": 13,
+    "with": [
+     {
+      "name": "아차산",
+      "answers": 12
+     },
+     {
+      "name": "인왕산",
+      "answers": 10
+     },
+     {
+      "name": "설악산",
+      "answers": 3
+     }
+    ]
+   },
+   "elevation_rank": 22,
+   "elevation_gain": -7
+  },
+  {
+   "rank": 16,
+   "name": "청계산",
+   "slug": "청계산",
+   "score": 33.7902,
+   "previous_rank": 16,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%B2%AD%EA%B3%84%EC%82%B0",
+   "entity_id": "4fb4f3ef-48e6-4e11-8e8b-2d6cd34e9f85",
+   "is_mountain": true,
+   "peak": "청계산",
+   "elevation_m": 616.3,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/regions/seoul/mountains/",
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     13,
+     12,
+     12,
+     16,
+     13,
+     15,
+     15,
+     16,
+     16
+    ]
+   },
+   "comention_4w": {
+    "answers": 17,
+    "with": [
+     {
+      "name": "아차산",
+      "answers": 15
+     },
+     {
+      "name": "인왕산",
+      "answers": 14
+     },
+     {
+      "name": "북한산",
+      "answers": 7
+     }
+    ]
+   },
+   "elevation_rank": 19,
+   "elevation_gain": -3
+  },
+  {
+   "rank": 17,
+   "name": "공룡능선",
+   "slug": "공룡능선",
+   "score": 30.9428,
+   "previous_rank": 17,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B3%B5%EB%A3%A1%EB%8A%A5%EC%84%A0",
+   "entity_id": "9e843d43-6e4d-4ed0-8130-54b161dcaa48",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 18,
+   "name": "남산",
+   "slug": "남산",
+   "score": 28.2514,
+   "previous_rank": 20,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%82%A8%EC%82%B0",
+   "entity_id": "8c267bc1-50cc-4e3c-963a-3469e3b3b757",
+   "is_mountain": true,
+   "peak": "남산",
+   "elevation_m": 262.0,
+   "elevation_source": "서울시·위키백과·올라가 등 국내 등산 안내 공통값",
+   "elevation_source_url": "https://ollaga.com/mountain",
+   "comention_4w": {
+    "answers": 12,
+    "with": [
+     {
+      "name": "인왕산",
+      "answers": 10
+     },
+     {
+      "name": "아차산",
+      "answers": 10
+     },
+     {
+      "name": "설악산",
+      "answers": 6
+     }
+    ]
+   },
+   "elevation_rank": 25,
+   "elevation_gain": -7
+  },
+  {
+   "rank": 19,
+   "name": "계방산",
+   "slug": "계방산",
+   "score": 21.6931,
+   "previous_rank": 23,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B3%84%EB%B0%A9%EC%82%B0",
+   "entity_id": "56ebb283-1c55-4387-afd9-f315319cf0ca",
+   "is_mountain": true,
+   "peak": "계방산",
+   "elevation_m": 1579.1,
+   "elevation_source": "산림청 100대 명산 · 산림청 산정보",
+   "elevation_source_url": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/FmmntSrch/selectFmmntSrchList.do?menuId=MENU_KFS_MAP_FMMNTSRCH",
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     15,
+     14,
+     15,
+     13,
+     15,
+     16,
+     18,
+     23,
+     19
+    ]
+   },
+   "comention_4w": {
+    "answers": 9,
+    "with": [
+     {
+      "name": "덕유산",
+      "answers": 9
+     },
+     {
+      "name": "태백산",
+      "answers": 9
+     },
+     {
+      "name": "소백산",
+      "answers": 8
+     }
+    ]
+   },
+   "elevation_rank": 5,
+   "elevation_gain": 14
+  },
+  {
+   "rank": 20,
+   "name": "함백산",
+   "slug": "함백산",
+   "score": 18.833,
+   "previous_rank": 22,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%95%A8%EB%B0%B1%EC%82%B0",
+   "entity_id": "f7df0715-dc77-4996-9c2e-bc7eecd4bc6a",
+   "is_mountain": true,
+   "peak": "함백산",
+   "elevation_m": 1573.0,
+   "elevation_source": "위키백과(대한민국 산 목록) · 산소통",
+   "elevation_source_url": "https://ko.wikipedia.org/wiki/한국의_산_목록",
+   "comention_4w": {
+    "answers": 12,
+    "with": [
+     {
+      "name": "덕유산",
+      "answers": 11
+     },
+     {
+      "name": "소백산",
+      "answers": 9
+     },
+     {
+      "name": "한라산",
+      "answers": 8
+     }
+    ]
+   },
+   "elevation_rank": 6,
+   "elevation_gain": 14
+  },
+  {
+   "rank": 21,
+   "name": "도봉산",
+   "slug": "도봉산",
+   "score": 18.5423,
+   "previous_rank": 32,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8F%84%EB%B4%89%EC%82%B0",
+   "entity_id": "2ff4880c-3bb2-4f7a-8e98-e75c7f1b9dbe",
+   "is_mountain": true,
+   "peak": "자운봉",
+   "elevation_m": 740.2,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/regions/seoul/mountains/",
+   "comention_4w": {
+    "answers": 9,
+    "with": [
+     {
+      "name": "인왕산",
+      "answers": 7
+     },
+     {
+      "name": "관악산",
+      "answers": 7
+     },
+     {
+      "name": "아차산",
+      "answers": 7
+     }
+    ]
+   },
+   "elevation_rank": 15,
+   "elevation_gain": 6
+  },
+  {
+   "rank": 22,
+   "name": "제주 올레길",
+   "slug": "제주-올레길",
+   "score": 17.7059,
+   "previous_rank": 25,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A0%9C%EC%A3%BC-%EC%98%AC%EB%A0%88%EA%B8%B8",
+   "entity_id": "f70c574f-d57b-4c33-9b61-452282c26bac",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 23,
+   "name": "네팔 히말라야 안나푸르나 코스",
+   "slug": "네팔-히말라야-안나푸르나-코스",
+   "score": 17.25,
+   "previous_rank": 24,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%84%A4%ED%8C%94-%ED%9E%88%EB%A7%90%EB%9D%BC%EC%95%BC-%EC%95%88%EB%82%98%ED%91%B8%EB%A5%B4%EB%82%98-%EC%BD%94%EC%8A%A4",
+   "entity_id": "f8b7b503-c47f-41e7-a824-a9257a0850eb",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 24,
+   "name": "속리산",
+   "slug": "속리산",
+   "score": 16.5078,
+   "previous_rank": 21,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%86%8D%EB%A6%AC%EC%82%B0",
+   "entity_id": "a94c4e18-2aae-4f1f-b129-cd06c90b11f6",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 25,
+   "name": "토레스 델 파이네 (W-트레킹)",
+   "slug": "토레스-델-파이네-w-트레킹",
+   "score": 16.4595,
+   "previous_rank": 50,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%86%A0%EB%A0%88%EC%8A%A4-%EB%8D%B8-%ED%8C%8C%EC%9D%B4%EB%84%A4-w-%ED%8A%B8%EB%A0%88%ED%82%B9",
+   "entity_id": "c59196c1-8551-474d-a705-b3bcb746cf88",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "rank_history": {
+    "weeks": [
+     "2026-10-25",
+     "2026-11-01",
+     "2026-11-08",
+     "2026-11-15",
+     "2026-11-22",
+     "2026-11-29",
+     "2026-12-06",
+     "2026-12-13",
+     "2026-12-20"
+    ],
+    "ranks": [
+     null,
+     46,
+     13,
+     24,
+     27,
+     38,
+     123,
+     50,
+     25
+    ]
+   },
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 26,
+   "name": "뉴질랜드 밀포드 트랙",
+   "slug": "뉴질랜드-밀포드-트랙",
+   "score": 16.2981,
+   "previous_rank": 26,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C-%EB%B0%80%ED%8F%AC%EB%93%9C-%ED%8A%B8%EB%9E%99",
+   "entity_id": "e84982a1-0f9a-4d79-a402-b4a522e1297d",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 27,
+   "name": "사패산",
+   "slug": "사패산",
+   "score": 14.637,
+   "previous_rank": 27,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%82%AC%ED%8C%A8%EC%82%B0",
+   "entity_id": "116f347c-b087-43c0-86cf-719a876f4732",
+   "is_mountain": true,
+   "peak": "사패산",
+   "elevation_m": 551.1,
+   "elevation_source": "산림청 산정보 · 아웃도어맵",
+   "elevation_source_url": "https://outdoor.sportsboy.kr/mountain/mountains",
+   "elevation_rank": 20,
+   "elevation_gain": 7
+  },
+  {
+   "rank": 28,
+   "name": "안나푸르나 서킷",
+   "slug": "안나푸르나-서킷",
+   "score": 14.1531,
+   "previous_rank": 33,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%88%EB%82%98%ED%91%B8%EB%A5%B4%EB%82%98-%EC%84%9C%ED%82%B7",
+   "entity_id": "65114e0b-6627-4ac1-b9d2-449d8afd4bdf",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 29,
+   "name": "토레스 델 파이네 국립공원",
+   "slug": "토레스-델-파이네-국립공원",
+   "score": 13.9431,
+   "previous_rank": 18,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%86%A0%EB%A0%88%EC%8A%A4-%EB%8D%B8-%ED%8C%8C%EC%9D%B4%EB%84%A4-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+   "entity_id": "c7e0e2cd-6d42-464d-9d77-5aae17adbb4d",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 30,
+   "name": "남미 파타고니아",
+   "slug": "남미-파타고니아",
+   "score": 13.4818,
+   "previous_rank": 29,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%82%A8%EB%AF%B8-%ED%8C%8C%ED%83%80%EA%B3%A0%EB%8B%88%EC%95%84",
+   "entity_id": "e9a19fe4-4080-41d6-9bbe-d51d3897d398",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 31,
+   "name": "네팔 히말라야",
+   "slug": "네팔-히말라야",
+   "score": 12.9968,
+   "previous_rank": 19,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%84%A4%ED%8C%94-%ED%9E%88%EB%A7%90%EB%9D%BC%EC%95%BC",
+   "entity_id": "08d9cbef-0283-4732-acf1-f030d5447697",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 32,
+   "name": "밀포드 사운드 (밀포드 트랙)",
+   "slug": "밀포드-사운드-밀포드-트랙",
+   "score": 12.4283,
+   "previous_rank": 35,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B0%80%ED%8F%AC%EB%93%9C-%EC%82%AC%EC%9A%B4%EB%93%9C-%EB%B0%80%ED%8F%AC%EB%93%9C-%ED%8A%B8%EB%9E%99",
+   "entity_id": "b3b0ed8c-cc65-4758-9ff5-000d2f3c1835",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 33,
+   "name": "북한산 둘레길",
+   "slug": "북한산-둘레길",
+   "score": 12.151,
+   "previous_rank": 68,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B6%81%ED%95%9C%EC%82%B0-%EB%91%98%EB%A0%88%EA%B8%B8",
+   "entity_id": "6d6d86e2-5ef3-4bf9-bd08-185f91f07902",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 34,
+   "name": "발왕산",
+   "slug": "발왕산",
+   "score": 11.4504,
+   "previous_rank": 47,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B0%9C%EC%99%95%EC%82%B0",
+   "entity_id": "61bfb7f9-204e-4026-a445-31884c469d3f",
+   "is_mountain": true,
+   "peak": "발왕산",
+   "elevation_m": 1459.1,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/rankings/highest-mountains/",
+   "elevation_rank": 9,
+   "elevation_gain": 25
+  },
+  {
+   "rank": 35,
+   "name": "울산바위 코스",
+   "slug": "울산바위-코스",
+   "score": 10.887,
+   "previous_rank": 67,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9A%B8%EC%82%B0%EB%B0%94%EC%9C%84-%EC%BD%94%EC%8A%A4",
+   "entity_id": "51ed0b84-76df-4a97-b5bf-c22b0e58bc1e",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 36,
+   "name": "계룡산",
+   "slug": "계룡산",
+   "score": 10.4283,
+   "previous_rank": 36,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B3%84%EB%A3%A1%EC%82%B0",
+   "entity_id": "4df587fe-1954-4b19-8162-ea65e858d6e3",
+   "is_mountain": true,
+   "peak": "계룡산",
+   "elevation_m": 846.5,
+   "elevation_source": "산림청 100대 명산 · 산림청 산정보",
+   "elevation_source_url": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/FmmntSrch/selectFmmntSrchList.do?menuId=MENU_KFS_MAP_FMMNTSRCH",
+   "elevation_rank": 12,
+   "elevation_gain": 24
+  },
+  {
+   "rank": 37,
+   "name": "강릉 바우길",
+   "slug": "강릉-바우길",
+   "score": 10.0899,
+   "previous_rank": 56,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B0%95%EB%A6%89-%EB%B0%94%EC%9A%B0%EA%B8%B8",
+   "entity_id": "71e2af34-8aa1-41d9-a30d-e9636a75311e",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 38,
+   "name": "경북 영덕 블루로드",
+   "slug": "경북-영덕-블루로드",
+   "score": 10.043,
+   "previous_rank": 71,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B2%BD%EB%B6%81-%EC%98%81%EB%8D%95-%EB%B8%94%EB%A3%A8%EB%A1%9C%EB%93%9C",
+   "entity_id": "d74f7271-aadb-44cb-8754-ea2fd508e42f",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 39,
+   "name": "철원 한탄강 주상절리길",
+   "slug": "철원-한탄강-주상절리길",
+   "score": 9.815,
+   "previous_rank": 57,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%B2%A0%EC%9B%90-%ED%95%9C%ED%83%84%EA%B0%95-%EC%A3%BC%EC%83%81%EC%A0%88%EB%A6%AC%EA%B8%B8",
+   "entity_id": "473015ef-f571-49ed-b569-e3aec92523cd",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 40,
+   "name": "한라산 영실~윗세오름",
+   "slug": "한라산-영실-윗세오름",
+   "score": 9.6078,
+   "previous_rank": 42,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%95%9C%EB%9D%BC%EC%82%B0-%EC%98%81%EC%8B%A4-%EC%9C%97%EC%84%B8%EC%98%A4%EB%A6%84",
+   "entity_id": "a6dc9937-d9bd-45ea-8952-c6c8e4d9e98f",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 41,
+   "name": "북한산 둘레길 1구간 (소나무숲길)",
+   "slug": "북한산-둘레길-1구간-소나무숲길",
+   "score": 9.2864,
+   "previous_rank": 48,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B6%81%ED%95%9C%EC%82%B0-%EB%91%98%EB%A0%88%EA%B8%B8-1%EA%B5%AC%EA%B0%84-%EC%86%8C%EB%82%98%EB%AC%B4%EC%88%B2%EA%B8%B8",
+   "entity_id": "170c075b-b3ac-4222-8eef-7f6104d8ee6e",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 42,
+   "name": "남산 둘레길",
+   "slug": "남산-둘레길",
+   "score": 9.1456,
+   "previous_rank": 34,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%82%A8%EC%82%B0-%EB%91%98%EB%A0%88%EA%B8%B8",
+   "entity_id": "803f4e55-d1f8-480c-874b-df0c55d359ab",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 43,
+   "name": "수락산",
+   "slug": "수락산",
+   "score": 8.9718,
+   "previous_rank": 72,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%88%98%EB%9D%BD%EC%82%B0",
+   "entity_id": "9c92328f-e81e-44ea-986c-81749968f0f2",
+   "is_mountain": true,
+   "peak": "수락산",
+   "elevation_m": 640.6,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/regions/seoul/mountains/",
+   "elevation_rank": 17,
+   "elevation_gain": 26
+  },
+  {
+   "rank": 44,
+   "name": "페루 잉카 트레일",
+   "slug": "페루-잉카-트레일",
+   "score": 8.9427,
+   "previous_rank": 28,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%8E%98%EB%A3%A8-%EC%9E%89%EC%B9%B4-%ED%8A%B8%EB%A0%88%EC%9D%BC",
+   "entity_id": "0619f049-06d7-4573-8a22-9652c4228e6c",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 45,
+   "name": "불암산",
+   "slug": "불암산",
+   "score": 8.9091,
+   "previous_rank": 31,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B6%88%EC%95%94%EC%82%B0",
+   "entity_id": "d684c7fb-5907-4bc5-91f8-beb93a8fc0cb",
+   "is_mountain": true,
+   "peak": "불암산",
+   "elevation_m": 509.7,
+   "elevation_source": "산림청 산정보 · 등산픽 2026-12-21 수집",
+   "elevation_source_url": "https://san-pick.com/regions/seoul/mountains/",
+   "elevation_rank": 21,
+   "elevation_gain": 24
+  },
+  {
+   "rank": 46,
+   "name": "서대문 안산 자락길",
+   "slug": "서대문-안산-자락길",
+   "score": 8.7468,
+   "previous_rank": 46,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EB%8C%80%EB%AC%B8-%EC%95%88%EC%82%B0-%EC%9E%90%EB%9D%BD%EA%B8%B8",
+   "entity_id": "f0992130-321a-469d-9a69-86cd4bb4fcea",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 47,
+   "name": "설악산 국립공원",
+   "slug": "설악산-국립공원",
+   "score": 8.7262,
+   "previous_rank": 37,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%A4%EC%95%85%EC%82%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+   "entity_id": "4f01fc6b-e707-43b7-9269-bdc22f858827",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 48,
+   "name": "에베레스트 베이스캠프",
+   "slug": "에베레스트-베이스캠프",
+   "score": 8.6452,
+   "previous_rank": 39,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%97%90%EB%B2%A0%EB%A0%88%EC%8A%A4%ED%8A%B8-%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%BA%A0%ED%94%84",
+   "entity_id": "17936f15-310c-477c-bace-f0b2a2d5a723",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 49,
+   "name": "히말라야 안나푸르나 베이스캠프",
+   "slug": "히말라야-안나푸르나-베이스캠프",
+   "score": 8.1471,
+   "previous_rank": 83,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%9E%88%EB%A7%90%EB%9D%BC%EC%95%BC-%EC%95%88%EB%82%98%ED%91%B8%EB%A5%B4%EB%82%98-%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%BA%A0%ED%94%84",
+   "entity_id": "32e44b10-f2de-4a2d-94bc-6299ea2ad881",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  },
+  {
+   "rank": 50,
+   "name": "남한산성",
+   "slug": "남한산성",
+   "score": 8.0873,
+   "previous_rank": 40,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%82%A8%ED%95%9C%EC%82%B0%EC%84%B1",
+   "entity_id": "a8e40410-2e9d-4881-8384-4c011e297364",
+   "is_mountain": false,
+   "peak": null,
+   "elevation_m": null,
+   "elevation_source": null,
+   "elevation_source_url": null,
+   "elevation_rank": null,
+   "elevation_gain": null
+  }
+ ],
+ "questions": [
+  {
+   "slug": "mountains-hiking-ko",
+   "text": "등산하기 가장 좋은 산은 어디인가?",
+   "score": 87.5,
+   "brands": 34,
+   "top3": [
+    "설악산",
+    "북한산",
+    "아차산"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/q/mountains-hiking-ko"
+  },
+  {
+   "slug": "mountain-trails-beginners-ko",
+   "text": "초보자에게 가장 좋은 등산 코스는?",
+   "score": 75.0,
+   "brands": 62,
+   "top3": [
+    "아차산",
+    "인왕산",
+    "용마산"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/q/mountain-trails-beginners-ko"
+  },
+  {
+   "slug": "travel-mountains-best-general",
+   "text": "단풍 구경하기 좋은 산 추천해 줘",
+   "score": 50.0,
+   "brands": 29,
+   "top3": [
+    "내장산",
+    "설악산",
+    "오대산"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/q/travel-mountains-best-general"
+  },
+  {
+   "slug": "travel-mountains-best-general-2",
+   "text": "겨울 눈꽃 산행하기 좋은 산 어디야?",
+   "score": 25.0,
+   "brands": 28,
+   "top3": [
+    "덕유산",
+    "태백산",
+    "소백산"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/q/travel-mountains-best-general-2"
+  },
+  {
+   "slug": "hiking-destinations-breathtaking-ko",
+   "text": "경관이 가장 멋진 트레킹 명소는?",
+   "score": 0.0,
+   "brands": 134,
+   "top3": [
+    "공룡능선",
+    "제주 올레길",
+    "네팔 히말라야 안나푸르나 코스"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/q/hiking-destinations-breathtaking-ko"
+  }
+ ],
+ "parks": [
+  {
+   "rank": 1,
+   "name": "옐로스톤 국립공원",
+   "score": 136.9635,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%98%90%EB%A1%9C%EC%8A%A4%ED%86%A4-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90"
+  },
+  {
+   "rank": 2,
+   "name": "설악산 국립공원",
+   "score": 91.3118,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%A4%EC%95%85%EC%82%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90"
+  },
+  {
+   "rank": 3,
+   "name": "지리산",
+   "score": 87.612,
+   "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A7%80%EB%A6%AC%EC%82%B0"
+  },
+  {
+   "rank": 4,
+   "name": "밴프 국립공원",
+   "score": 69.5078,
+   "genrank_url": "https://www.genrank.com/ko-kr/c/places-travel-parks"
+  },
+  {
+   "rank": 5,
+   "name": "세렝게티 국립공원",
+   "score": 57.9322,
+   "genrank_url": "https://www.genrank.com/ko-kr/c/places-travel-parks"
+  }
+ ]
+}

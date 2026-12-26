@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Godoyeokjeon//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:godo-yeokjeon-weekly-2026@local
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20261227T090000
+DTEND;TZID=Asia/Seoul:20261227T093000
+RRULE:FREQ=WEEKLY;COUNT=8
+SUMMARY:GenRank 산 순위 새 측정 — 고도역전에서 다시 보기
+DESCRIPTION:GenRank.com 산 및 등산로 순위가 일요일에 갱신됩니다. 고도역전에서 AI 순위와 해발고도를 다시 세워 보세요. 출처: GenRank.com
+URL:https://www.genrank.com/ko-kr/c/places-travel-mountains
+END:VEVENT
+END:VCALENDAR

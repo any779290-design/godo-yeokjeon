@@ -1,0 +1,4 @@
+Flask>=3.0
+# 선택: 폰트 서브셋 빌드 (src/build.py) — woff2 출력에 필요
+fonttools[woff]>=4.0
+brotli>=1.1

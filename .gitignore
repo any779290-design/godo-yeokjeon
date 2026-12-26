@@ -1,0 +1,8 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+node_modules/
+/data/charset.txt
+.DS_Store
+/review/local_subpath/
